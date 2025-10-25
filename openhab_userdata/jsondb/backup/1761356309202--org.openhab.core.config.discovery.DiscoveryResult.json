@@ -23,7 +23,7 @@
       "representationProperty": "geolocation",
       "flag": "NEW",
       "label": "Local Moon",
-      "timestamp": "2025-10-24T01:11:50.584598913Z",
+      "timestamp": "2025-10-25T01:38:28.698640408Z",
       "timeToLive": -1
     }
   },
@@ -52,7 +52,7 @@
       "representationProperty": "geolocation",
       "flag": "NEW",
       "label": "Local Sun",
-      "timestamp": "2025-10-24T01:11:50.596801659Z",
+      "timestamp": "2025-10-25T01:38:28.686763265Z",
       "timeToLive": -1
     }
   }
