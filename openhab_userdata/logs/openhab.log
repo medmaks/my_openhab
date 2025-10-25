@@ -1,0 +1,65 @@
+2025-10-25 03:38:01.291 [INFO ] [org.openhab.core.Activator          ] - Starting openHAB 4.2.1 (Release Build)
+2025-10-25 03:38:01.632 [INFO ] [.core.internal.i18n.I18nProviderImpl] - Time zone set to 'Europe/Kiev'.
+2025-10-25 03:38:01.641 [INFO ] [.core.internal.i18n.I18nProviderImpl] - Location set to '50.4037376,30.6413568'.
+2025-10-25 03:38:01.642 [INFO ] [.core.internal.i18n.I18nProviderImpl] - Locale set to 'uk_UA'.
+2025-10-25 03:38:05.695 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:05.696 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:05.708 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:05.779 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:05.791 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:05.828 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:05.845 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:05.856 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:05.881 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:05.895 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:05.907 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:05.919 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:05.935 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:05.950 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:05.977 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:06.002 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:06.022 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:06.046 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:06.091 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:06.148 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:06.367 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:07.903 [INFO ] [el.core.internal.ModelRepositoryImpl] - Loading model 'demo.items'
+2025-10-25 03:38:08.136 [INFO ] [el.core.internal.ModelRepositoryImpl] - Loading model 'lighting.items'
+2025-10-25 03:38:08.145 [INFO ] [el.core.internal.ModelRepositoryImpl] - Loading model 'virtual.items'
+2025-10-25 03:38:08.300 [INFO ] [el.core.internal.ModelRepositoryImpl] - Loading model 'rrd4j.persist'
+2025-10-25 03:38:08.528 [INFO ] [el.core.internal.ModelRepositoryImpl] - Loading model 'demo.sitemap'
+2025-10-25 03:38:10.958 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:11.031 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:11.125 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:11.159 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:12.284 [INFO ] [.core.model.lsp.internal.ModelServer] - Started Language Server Protocol (LSP) service on port 5007
+2025-10-25 03:38:12.396 [INFO ] [el.core.internal.ModelRepositoryImpl] - Loading model 'virtual.rules'
+2025-10-25 03:38:13.514 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:13.545 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:13.582 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:13.680 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:13.710 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:13.782 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:13.933 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:14.169 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:14.381 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:14.451 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:14.567 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:38:27.960 [INFO ] [e.automation.internal.RuleEngineImpl] - Rule engine started.
+2025-10-25 03:42:25.626 [INFO ] [basic.internal.servlet.WebAppServlet] - Stopped Basic UI
+2025-10-25 03:42:26.107 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:42:26.156 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:42:26.185 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:42:26.221 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:42:26.251 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:42:26.275 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:42:26.298 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:42:26.340 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:42:26.373 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:42:26.390 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:42:26.408 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:42:26.442 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:42:26.474 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:42:26.490 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:42:26.503 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
+2025-10-25 03:42:26.549 [INFO ] [e.io.rest.internal.filter.CorsFilter] - enabled CORS for REST API.
