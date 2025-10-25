@@ -1,0 +1,49 @@
+import java.util.Random
+
+var Timer t = null
+var double lastTemperature = 20.0
+var double lastHumidity = 50.0
+val Random rnd = new Random()
+
+//  Генератор даних 
+rule "Update Virtual Sensors every second"
+when
+    System started
+then
+    if (t === null) {
+        t = createTimer(now, [ |
+            //  Оновлення температури 
+            var double newTemperature = lastTemperature + (rnd.nextDouble() - 0.5) * 0.5
+            if (newTemperature > 40)  newTemperature = 40
+            if (newTemperature < -20) newTemperature = -20
+            VirtualThermometer.postUpdate(newTemperature)
+            lastTemperature = newTemperature
+
+            //  Оновлення вологості 
+            var double newHumidity = lastHumidity + (rnd.nextDouble() - 0.5) * 1.0
+            if (newHumidity > 99) newHumidity = 99
+            if (newHumidity < 10) newHumidity = 10
+            VirtualHumidity.postUpdate(newHumidity)
+            lastHumidity = newHumidity
+
+            //  Перезапуск таймера 
+            t.reschedule(now.plusSeconds(1))
+        ])
+    }
+end
+
+//  Сповіщення про температуру
+rule "Temperature Alert"
+when
+    Item VirtualThermometer changed // Запускати, коли температура змінилася
+then
+    // Отримуємо поточне значення. 
+    // `newState` - це спеціальна змінна у правилах.
+    val newTemp = newState as Number
+
+    // Перевіряємо умову
+    if (newTemp > 30) {
+        // Відправляємо повідомлення в лог
+        logInfo("TemperatureAlert", "УВАГА! Температура перевищила 30°C! Поточне значення: " + newTemp)
+    }
+end

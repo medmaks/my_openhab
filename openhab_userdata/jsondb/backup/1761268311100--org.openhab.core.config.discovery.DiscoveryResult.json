@@ -1,0 +1,59 @@
+{
+  "astro:moon:local": {
+    "class": "org.openhab.core.config.discovery.internal.DiscoveryResultImpl",
+    "value": {
+      "thingUID": {
+        "segments": [
+          "astro",
+          "moon",
+          "local"
+        ],
+        "uid": "astro:moon:local"
+      },
+      "thingTypeUID": {
+        "segments": [
+          "astro",
+          "moon"
+        ],
+        "uid": ""
+      },
+      "properties": {
+        "geolocation": "50.4037376,30.6413568"
+      },
+      "representationProperty": "geolocation",
+      "flag": "NEW",
+      "label": "Local Moon",
+      "timestamp": "2025-10-24T01:11:50.584598913Z",
+      "timeToLive": -1
+    }
+  },
+  "astro:sun:local": {
+    "class": "org.openhab.core.config.discovery.internal.DiscoveryResultImpl",
+    "value": {
+      "thingUID": {
+        "segments": [
+          "astro",
+          "sun",
+          "local"
+        ],
+        "uid": "astro:sun:local"
+      },
+      "thingTypeUID": {
+        "segments": [
+          "astro",
+          "sun"
+        ],
+        "uid": ""
+      },
+      "properties": {
+        "geolocation": "50.4037376,30.6413568",
+        "useMeteorologicalSeason": false
+      },
+      "representationProperty": "geolocation",
+      "flag": "NEW",
+      "label": "Local Sun",
+      "timestamp": "2025-10-24T01:11:50.596801659Z",
+      "timeToLive": -1
+    }
+  }
+}

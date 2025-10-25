@@ -1,0 +1,11 @@
+sitemap demo label="My Home Automation" {
+  Frame label="Sensors" {
+    Text item=VirtualThermometer icon="temperature"
+    Text item=VirtualHumidity   icon="humidity"
+    Switch item=MyLightSwitch // <-- ДОДАЙ ЦЕЙ РЯДОК
+  }
+  Frame label="Combined chart" {
+    // Ми просимо намалювати графік для ГРУПИ
+    Chart item=gSensorChart period=h refresh=60000 service="rrd4j"
+  }
+}

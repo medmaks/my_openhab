@@ -1,0 +1,36 @@
+{
+  "Sleba Maksym": {
+    "class": "org.openhab.core.auth.ManagedUser",
+    "value": {
+      "name": "Sleba Maksym",
+      "passwordHash": "AGWDkQjY27MHWqm4TtuMN67rHPNwziv/ByUuC01pWXia1SiajMSFBfN9u+nIJH3Q4e/Hv6hXTUbG9MLfP1XyhQ\u003d\u003d",
+      "passwordSalt": "7caZViahAcFhgnpbF+c6g3gpQ7xJROPNqQZJ8fC6PG0uo8tqvkFLBiHxpJpcB4OYjCI5owwUfAgwmOWgq3+joQ\u003d\u003d",
+      "roles": [
+        "administrator"
+      ],
+      "sessions": [
+        {
+          "sessionId": "9b8345c5-3a0c-4c65-a908-bcae8ab36041",
+          "refreshToken": "e0b6655bbc214789b6d82e1248996e20",
+          "createdTime": "Oct 24, 2025, 12:02:15 AM",
+          "lastRefreshTime": "Oct 24, 2025, 2:15:51 AM",
+          "clientId": "http://localhost:8080",
+          "redirectUri": "http://localhost:8080",
+          "scope": "admin",
+          "sessionCookie": true
+        },
+        {
+          "sessionId": "dd44572f-99f7-45e0-a9f1-1f008941a352",
+          "refreshToken": "7acef4e7aa6d4f5d97e9f3117cd911f1",
+          "createdTime": "Oct 24, 2025, 2:21:07 AM",
+          "lastRefreshTime": "Oct 25, 2025, 2:15:35 AM",
+          "clientId": "http://localhost:8080",
+          "redirectUri": "http://localhost:8080",
+          "scope": "admin",
+          "sessionCookie": true
+        }
+      ],
+      "apiTokens": []
+    }
+  }
+}

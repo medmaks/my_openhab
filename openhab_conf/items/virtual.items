@@ -1,0 +1,4 @@
+Group gSensorChart "Графік сенсорів"
+
+Number VirtualThermometer "Віртуальний термометр [%.1f °C]" <temperature> (gSensorChart)
+Number VirtualHumidity   "Віртуальна вологість [%.0f %%]"  <humidity>    (gSensorChart)

@@ -1,0 +1,11 @@
+Strategies {
+  everyMinute : "0 * * * * ?"
+  everyHour   : "0 0 * * * ?"
+  everyDay    : "0 0 0 * * ?"
+  default = everyMinute
+}
+Items {
+  // Цей один рядок (із зірочкою) означає:
+  // "Зберігати всі елементи, що входять до групи gSensorChart"
+  gSensorChart* : strategy = everyMinute, everyChange
+}
